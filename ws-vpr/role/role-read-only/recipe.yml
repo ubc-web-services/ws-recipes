@@ -9,7 +9,6 @@ install:
   - menu_ui
   - path
   - taxonomy
-  - toolbar
   - user
 config:
   actions:

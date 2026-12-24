@@ -5,9 +5,9 @@ install:
   # core
   - file
   - menu_ui
+  - navigation
   - path
   - taxonomy
-  - toolbar
 config:
   actions:
     user.role.content_creator:
@@ -22,9 +22,9 @@ config:
         - 'access administration pages'
         - 'access content overview'
         - 'access files overview'
+        - 'access navigation'
         - 'access site in maintenance mode'
         - 'access taxonomy overview'
-        - 'access toolbar'
         - 'administer menu'
         - 'administer url aliases'
         - 'create url aliases'
