@@ -12,7 +12,6 @@ install:
   - user
   - views
   # contrib
-  - allowed_formats
   - auto_entitylabel
   - field_group
   - maxlength

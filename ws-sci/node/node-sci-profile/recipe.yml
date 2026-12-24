@@ -18,7 +18,6 @@ install:
   - views
   # contrib
   - address
-  - allowed_formats
   - conditional_fields
   - field_group
   - focal_point

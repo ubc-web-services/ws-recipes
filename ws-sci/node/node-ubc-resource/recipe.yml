@@ -13,7 +13,6 @@ install:
   - user
   - views
   # contrib
-  - allowed_formats
   - better_exposed_filters
   - maxlength
   - metatag

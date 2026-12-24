@@ -15,7 +15,6 @@ install:
   - user
   - views
   # contrib
-  - allowed_formats
   - better_exposed_filters
   - field_group
   - maxlength

@@ -17,7 +17,6 @@ install:
   - user
   - views
   # contrib
-  - allowed_formats
   - field_group
   - focal_point
   - maxlength
@@ -62,9 +61,6 @@ config:
                 maxlength_js_label_summary: 'Content limited to @limit characters, remaining: <strong>@remaining</strong>'
                 maxlength_js_enforce: true
                 maxlength_js_truncate_html: false
-              allowed_formats:
-                hide_help: 0
-                hide_guidelines: 0
         -
           name: field_event_link
           options:

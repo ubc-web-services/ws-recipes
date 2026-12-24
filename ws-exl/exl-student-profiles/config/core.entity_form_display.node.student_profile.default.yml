@@ -13,7 +13,6 @@ dependencies:
     - image.style.thumbnail
     - node.type.student_profile
   module:
-    - allowed_formats
     - field_group
     - maxlength
     - path
@@ -60,9 +59,6 @@ content:
         maxlength_js_summary: 160
         maxlength_js_label_summary: 'Content limited to @limit characters, remaining: <strong>@remaining</strong>'
         maxlength_js_enforce: true
-      allowed_formats:
-        hide_help: '0'
-        hide_guidelines: '0'
   created:
     type: datetime_timestamp
     weight: 4
@@ -91,9 +87,6 @@ content:
         maxlength_js: 350
         maxlength_js_label: 'Content limited to @limit characters, remaining: <strong>@remaining</strong>'
         maxlength_js_enforce: true
-      allowed_formats:
-        hide_help: '0'
-        hide_guidelines: '0'
   field_student_first_name:
     type: string_textfield
     weight: 1

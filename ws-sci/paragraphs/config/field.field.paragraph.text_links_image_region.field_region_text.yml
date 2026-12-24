@@ -5,12 +5,7 @@ dependencies:
     - field.storage.paragraph.field_region_text
     - paragraphs.paragraphs_type.text_links_image_region
   module:
-    - allowed_formats
     - text
-third_party_settings:
-  allowed_formats:
-    allowed_formats:
-      - filtered_text
 id: paragraph.text_links_image_region.field_region_text
 field_name: field_region_text
 entity_type: paragraph
@@ -21,5 +16,7 @@ required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings: 
+  allowed_formats:
+      - filtered_text
 field_type: text_long

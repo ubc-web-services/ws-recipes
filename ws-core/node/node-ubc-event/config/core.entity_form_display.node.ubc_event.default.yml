@@ -17,7 +17,6 @@ dependencies:
     - node.type.ubc_event
   module:
     - address
-    - allowed_formats
     - datetime_range
     - datetimehideseconds
     - field_group
@@ -81,9 +80,6 @@ content:
         maxlength_js_label_summary: 'Content limited to @limit characters, remaining: <strong>@remaining</strong>'
         maxlength_js_enforce: true
         maxlength_js_truncate_html: false
-      allowed_formats:
-        hide_help: '0'
-        hide_guidelines: '0'
     region: content
   created:
     type: datetime_timestamp

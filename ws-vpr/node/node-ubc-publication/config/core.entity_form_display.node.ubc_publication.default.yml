@@ -12,7 +12,6 @@ dependencies:
     - field.field.node.ubc_publication.field_publication_year
     - node.type.ubc_publication
   module:
-    - allowed_formats
     - datetime
     - field_group
     - link

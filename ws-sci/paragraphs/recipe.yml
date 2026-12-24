@@ -8,7 +8,6 @@ install:
   - taxonomy
   - text
   #contrib
-  - allowed_formats
   - entity_reference_revisions
   - field_group
   - focal_point

@@ -5,12 +5,7 @@ dependencies:
     - field.storage.node.field_guide_additional_resources
     - node.type.guide
   module:
-    - allowed_formats
     - text
-third_party_settings:
-  allowed_formats:
-    allowed_formats:
-      - filtered_text
 id: node.guide.field_guide_additional_resources
 field_name: field_guide_additional_resources
 entity_type: node
@@ -21,5 +16,7 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings: 
+  allowed_formats:
+      - filtered_text
 field_type: text_long

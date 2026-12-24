@@ -10,7 +10,6 @@ install:
   - text
   - user
   # contrib
-  - allowed_formats
   - maxlength
   - metatag
   - pathauto

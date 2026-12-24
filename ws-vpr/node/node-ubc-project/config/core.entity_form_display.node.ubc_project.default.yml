@@ -10,7 +10,6 @@ dependencies:
     - image.style.medium
     - node.type.ubc_project
   module:
-    - allowed_formats
     - field_group
     - focal_point
     - link

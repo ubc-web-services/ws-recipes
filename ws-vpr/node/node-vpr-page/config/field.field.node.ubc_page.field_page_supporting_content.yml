@@ -5,16 +5,7 @@ dependencies:
     - field.storage.node.field_page_supporting_content
     - node.type.ubc_page
   module:
-    - allowed_formats
     - text
-third_party_settings:
-  allowed_formats:
-    filtered_text: filtered_text
-    basic_html: '0'
-    simple: '0'
-    restricted_html: '0'
-    full_html: '0'
-    plain_text: '0'
 id: node.ubc_page.field_page_supporting_content
 field_name: field_page_supporting_content
 entity_type: node
@@ -25,5 +16,7 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings: 
+  allowed_formats:
+    - filtered_text
 field_type: text_long

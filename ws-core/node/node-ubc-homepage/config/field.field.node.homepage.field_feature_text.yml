@@ -5,11 +5,7 @@ dependencies:
     - field.storage.node.field_feature_text
     - node.type.homepage
   module:
-    - allowed_formats
-    - text
-third_party_settings:
-  allowed_formats:
-    - simple
+    - text  
 id: node.homepage.field_feature_text
 field_name: field_feature_text
 entity_type: node
@@ -20,5 +16,7 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings: 
+  allowed_formats:
+    - simple
 field_type: text_long

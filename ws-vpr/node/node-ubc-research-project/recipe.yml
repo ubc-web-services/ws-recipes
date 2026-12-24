@@ -16,7 +16,6 @@ install:
   - user
   - views
   # contrib
-  - allowed_formats
   - field_group
   - focal_point
   - maxlength
