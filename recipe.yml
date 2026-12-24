@@ -36,9 +36,6 @@ recipes:
 install:
   # core
   - language
-  # services
-  - jsonapi
-  - rest
   # contrib
   # navigation / menus
   - easy_breadcrumb
