@@ -28,12 +28,6 @@ config:
   actions:
     # assign announcement permissions
     user.role.content_creator:
-      # If this role already exists, then this action has no effect. If it doesn't exist, we'll create it with the following values.
-      createIfNotExists:
-        id: content_creator
-        label: Content Creator
-        weight: 5
-        is_admin: false
       grantPermissions:
         - 'create ubc_announcement content'
         - 'delete own ubc_announcement content'
@@ -42,12 +36,6 @@ config:
         - 'revert ubc_announcement revisions'
         - 'view ubc_announcement revisions'
     user.role.editor:
-      # If this role already exists, then this action has no effect. If it doesn't exist, we'll create it with the following values.
-      createIfNotExists:
-        id: editor
-        label: Editor
-        weight: 6
-        is_admin: false
       grantPermissions:
         - 'create terms in announcement_type'
         - 'delete terms in announcement_type'
